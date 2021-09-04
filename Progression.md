@@ -14,7 +14,8 @@ Disable workbench?
 - 
 
 ## General - General skills accessible by all
-- Rifle
+- Rifle (as you perk up a skill you can learn to make ammo)
+- Bows
 - Shotgun
 - Pistol
 - Bladed weapons
