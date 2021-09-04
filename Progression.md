@@ -32,6 +32,7 @@ Disable workbench?
 - Make Sledge bar for sledge turret (+Smith)
 
 ## Chef
+- Metabolism aura (less hunger/thirst, and stamina regen boost)
 - Animal tracker
 - Farming?
 - Craft oven
