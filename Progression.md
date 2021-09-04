@@ -39,7 +39,7 @@ Disable workbench?
 - Make foods
 
 ## Doctor
-- hp regen aura
+- Damage reduction aura
 - craft first aid kits
 - Craft chem lab
 - Make syringe for healing turret (+Smith)
@@ -53,7 +53,7 @@ Disable workbench?
 - Make Tools - Makes tools
 
 ## Electrician
-- stun resist/damage reduction aura aura
+- stun resist aura
 - Craft Elecrtical Toolbox
 - Make Electric Turrets
 - Make circuitboard for Robotic Turrets (+Smith?)
