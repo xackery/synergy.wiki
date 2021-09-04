@@ -55,7 +55,7 @@ Disable workbench?
 
 ## Electrician
 - stun resist aura
-- Craft Elecrtical Toolbox
+- Craft Arc Welder
 - Make Electric Turrets
 - Make circuitboard for Robotic Turrets (+Smith?)
 
