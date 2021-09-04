@@ -53,14 +53,14 @@ Disable workbench?
 - Make Tools - Makes tools
 
 ## Electrician
-- stun resist aura
+- stun resist/damage reduction aura aura
 - Craft Elecrtical Toolbox
 - Make Electric Turrets
 - Craft electrical components
 - Make circuitboard for Robotic Turrets (+Smith?)
 
 ## Gambler
-- Lucky Looter aura
+- Lucky Looter/bonus item find aura
 - Makes slot machine (cycles items to make others)
 - Craft duke turret (+Smith) - uses dukes as ammo
 - 
