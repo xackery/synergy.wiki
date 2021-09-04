@@ -56,7 +56,6 @@ Disable workbench?
 - stun resist/damage reduction aura aura
 - Craft Elecrtical Toolbox
 - Make Electric Turrets
-- Craft electrical components
 - Make circuitboard for Robotic Turrets (+Smith?)
 
 ## Gambler
